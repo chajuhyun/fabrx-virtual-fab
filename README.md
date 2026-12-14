@@ -17,6 +17,12 @@
 
 ![아키텍처](FabRx_기술아키텍처_흐름도.png)
 
+## 🎬 시연 영상
+
+![FabRx 시연 미리보기](docs/demo_preview.gif)
+
+전체 영상(4분 30초)은 [여기서 받을 수 있어요](https://github.com/chajuhyun/fabrx-virtual-fab/raw/main/docs/fabrx_demo.mp4).
+
 ## 한눈에 보기
 
 | | |
@@ -78,8 +84,5 @@ TCAD서비스/       TCAD 재검증 서비스 (모의 서버 포함)
 
 | 파일 | 내용 |
 |---|---|
-| [시연영상_FabRx.mp4](docs/시연영상_FabRx.mp4) | Unity 가상 팹과 공정 판정 화면을 보여주는 시연 영상 (4분 30초) |
+| [fabrx_demo.mp4](https://github.com/chajuhyun/fabrx-virtual-fab/raw/main/docs/fabrx_demo.mp4) | Unity 가상 팹과 공정 판정 화면을 보여주는 시연 영상 (4분 30초) |
 | [최종발표자료_FabRx.pdf](docs/최종발표자료_FabRx.pdf) | 팀 프로젝트 최종 발표 자료 |
-| [발표자료_TCAD_서로게이트_모델선정.pdf](docs/발표자료_TCAD_서로게이트_모델선정.pdf) | TCAD 서로게이트 모델 선정 발표 |
-| [보고서_TCAD_서로게이트_모델선정.pdf](docs/보고서_TCAD_서로게이트_모델선정.pdf) | TCAD 서로게이트 모델 선정 통합 보고서 |
-| [보고서_최종모델_채택.pdf](docs/보고서_최종모델_채택.pdf) | 최종 모델 채택 보고서 |
