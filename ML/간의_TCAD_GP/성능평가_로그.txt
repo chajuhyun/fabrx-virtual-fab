@@ -1,0 +1,14 @@
+cv seed 0 21 s
+cv seed 1 41 s
+cv seed 2 64 s
+학습곡선 0.25
+학습곡선 0.5
+학습곡선 0.75
+학습곡선 1.0
+팔 도즈+ 8
+팔 에피− 16
+팔 에피+ 11
+팔 산화막− 6
+팔 산화막+ 6
+평가 저장 C:\Users\User\Downloads\TCAD_ML\대량작업2\간의_TCAD\결과\성능_평가.npz
+보고서 작성: C:\Users\User\Downloads\TCAD_ML\대량작업2\간의_TCAD\결과\성능보고서.md

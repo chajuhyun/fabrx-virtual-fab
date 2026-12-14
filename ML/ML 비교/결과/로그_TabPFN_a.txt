@@ -1,0 +1,16 @@
+== 9 TabPFN v2
+  CV seed 0
+  CV seed 1
+  외삽 끝
+  팔 끝
+  사후 검증 끝
+  잡음 학습 끝
+9 TabPFN v2 끝 346 s
+== 11 TabPFN 2단
+  CV seed 0
+  CV seed 1
+  외삽 끝
+  팔 끝
+  사후 검증 끝
+  잡음 학습 끝
+11 TabPFN 2단 끝 354 s

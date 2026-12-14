@@ -1,0 +1,32 @@
+2026-10-21 21:37:25,475 INFO TCAD 서비스 시작: http://0.0.0.0:8400  동시실행 1  계산모드 real  인증 사용
+2026-10-21 21:37:27,114 INFO 127.0.0.1 "GET /health/ready HTTP/1.1" 200 -
+2026-10-21 21:37:32,972 INFO 127.0.0.1 "POST /api/v1/tcad/verify HTTP/1.1" 202 -
+2026-10-21 21:37:39,357 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:38:24,747 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:39:10,111 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:39:55,485 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:40:40,823 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:41:26,194 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:42:11,543 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:42:56,893 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:43:42,242 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:44:27,602 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:45:12,952 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:45:58,328 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:46:43,697 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:47:29,068 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:48:14,480 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:48:59,904 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:49:45,271 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:50:30,617 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:51:15,962 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:52:01,340 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:52:46,691 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:53:32,070 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:54:17,428 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:55:02,811 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:55:48,225 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:56:33,527 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+2026-10-21 21:57:18,879 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
+900003 서비스/tcad_verify IV ok     Vth=2.2582877760769735 BV=41.11703688066623 시도 1회
+2026-10-21 21:58:04,260 INFO 127.0.0.1 "GET /api/v1/tcad/jobs/real-test-1 HTTP/1.1" 200 -
